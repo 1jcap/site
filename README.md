@@ -1,11 +1,10 @@
-# using this as web page
-because it is simple and it works.
-this is the furst thing im building to start.
+# this page is my "index"
 
-using this mainly as an index to redirect anyone to projects and my social media accounts
-and also other types of info.
+most relevant info about me and my other links to social media, along some other useless info about the things I do.
 
-planning to grow this in the next months.
+I am using this format instead of an actual link page (like linktree, carrd, etc) because I believe it gives me more freedom to just put whatever I want here on my own terms (and following GitHub pages terms as well) and also doing this without having to pay anything.
+
+I will showcase projects, updates, media I will eventually create, and anything I might do that I consider interesting.
 
 
 
